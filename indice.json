@@ -1,0 +1,146 @@
+{
+  "format": "jp-vocab-index",
+  "version": 1,
+  "lists": [
+    {
+      "id": "kanjilearning-1-p02-21",
+      "name": "Kanjilearning 1 2 - 21",
+      "description": "147 palabras del cuaderno Kanjilearning 1, páginas 2 a 21.",
+      "wordCount": 147,
+      "file": "listas/kanjilearning-1-p02-21.json"
+    },
+    {
+      "id": "kanjilearning-1-p22-41",
+      "name": "Kanjilearning 1 22 - 41",
+      "description": "131 palabras del cuaderno Kanjilearning 1, páginas 22 a 41.",
+      "wordCount": 131,
+      "file": "listas/kanjilearning-1-p22-41.json"
+    },
+    {
+      "id": "kanjilearning-1-p42-61",
+      "name": "Kanjilearning 1 42 - 61",
+      "description": "121 palabras del cuaderno Kanjilearning 1, páginas 42 a 61.",
+      "wordCount": 121,
+      "file": "listas/kanjilearning-1-p42-61.json"
+    },
+    {
+      "id": "kanjilearning-1-p62-81",
+      "name": "Kanjilearning 1 62 - 81",
+      "description": "144 palabras del cuaderno Kanjilearning 1, páginas 62 a 81.",
+      "wordCount": 144,
+      "file": "listas/kanjilearning-1-p62-81.json"
+    },
+    {
+      "id": "kanjilearning-1-p82-91",
+      "name": "Kanjilearning 1 82 - 91",
+      "description": "66 palabras del cuaderno Kanjilearning 1, páginas 82 a 91.",
+      "wordCount": 66,
+      "file": "listas/kanjilearning-1-p82-91.json"
+    },
+    {
+      "id": "kanjilearning-2-p02-21",
+      "name": "Kanjilearning 2 2 - 21",
+      "description": "154 palabras del cuaderno Kanjilearning 2, páginas 2 a 21.",
+      "wordCount": 154,
+      "file": "listas-2/kanjilearning-2-p02-21.json"
+    },
+    {
+      "id": "kanjilearning-2-p22-41",
+      "name": "Kanjilearning 2 22 - 41",
+      "description": "160 palabras del cuaderno Kanjilearning 2, páginas 22 a 41.",
+      "wordCount": 160,
+      "file": "listas-2/kanjilearning-2-p22-41.json"
+    },
+    {
+      "id": "kanjilearning-2-p42-61",
+      "name": "Kanjilearning 2 42 - 61",
+      "description": "168 palabras del cuaderno Kanjilearning 2, páginas 42 a 61.",
+      "wordCount": 168,
+      "file": "listas-2/kanjilearning-2-p42-61.json"
+    },
+    {
+      "id": "kanjilearning-2-p62-81",
+      "name": "Kanjilearning 2 62 - 81",
+      "description": "156 palabras del cuaderno Kanjilearning 2, páginas 62 a 81.",
+      "wordCount": 156,
+      "file": "listas-2/kanjilearning-2-p62-81.json"
+    },
+    {
+      "id": "kanjilearning-2-p82-94",
+      "name": "Kanjilearning 2 82 - 94",
+      "description": "104 palabras del cuaderno Kanjilearning 2, páginas 82 a 94.",
+      "wordCount": 104,
+      "file": "listas-2/kanjilearning-2-p82-94.json"
+    },
+    {
+      "id": "kanjilearning-1-p02-21-eng",
+      "name": "Kanjilearning 1 2 - 21-eng",
+      "description": "147 words from the workbook Kanjilearning 1, pages 2 to 21.",
+      "wordCount": 147,
+      "file": "listas-eng/kanjilearning-1-p02-21-eng.json"
+    },
+    {
+      "id": "kanjilearning-1-p22-41-eng",
+      "name": "Kanjilearning 1 22 - 41-eng",
+      "description": "131 words from the workbook Kanjilearning 1, pages 22 to 41.",
+      "wordCount": 131,
+      "file": "listas-eng/kanjilearning-1-p22-41-eng.json"
+    },
+    {
+      "id": "kanjilearning-1-p42-61-eng",
+      "name": "Kanjilearning 1 42 - 61-eng",
+      "description": "121 words from the workbook Kanjilearning 1, pages 42 to 61.",
+      "wordCount": 121,
+      "file": "listas-eng/kanjilearning-1-p42-61-eng.json"
+    },
+    {
+      "id": "kanjilearning-1-p62-81-eng",
+      "name": "Kanjilearning 1 62 - 81-eng",
+      "description": "144 words from the workbook Kanjilearning 1, pages 62 to 81.",
+      "wordCount": 144,
+      "file": "listas-eng/kanjilearning-1-p62-81-eng.json"
+    },
+    {
+      "id": "kanjilearning-1-p82-91-eng",
+      "name": "Kanjilearning 1 82 - 91-eng",
+      "description": "66 words from the workbook Kanjilearning 1, pages 82 to 91.",
+      "wordCount": 66,
+      "file": "listas-eng/kanjilearning-1-p82-91-eng.json"
+    },
+    {
+      "id": "kanjilearning-2-p02-21-eng",
+      "name": "Kanjilearning 2 2 - 21-eng",
+      "description": "154 words from the workbook Kanjilearning 2, pages 2 to 21.",
+      "wordCount": 154,
+      "file": "listas-2-eng/kanjilearning-2-p02-21-eng.json"
+    },
+    {
+      "id": "kanjilearning-2-p22-41-eng",
+      "name": "Kanjilearning 2 22 - 41-eng",
+      "description": "160 words from the workbook Kanjilearning 2, pages 22 to 41.",
+      "wordCount": 160,
+      "file": "listas-2-eng/kanjilearning-2-p22-41-eng.json"
+    },
+    {
+      "id": "kanjilearning-2-p42-61-eng",
+      "name": "Kanjilearning 2 42 - 61-eng",
+      "description": "168 words from the workbook Kanjilearning 2, pages 42 to 61.",
+      "wordCount": 168,
+      "file": "listas-2-eng/kanjilearning-2-p42-61-eng.json"
+    },
+    {
+      "id": "kanjilearning-2-p62-81-eng",
+      "name": "Kanjilearning 2 62 - 81-eng",
+      "description": "156 words from the workbook Kanjilearning 2, pages 62 to 81.",
+      "wordCount": 156,
+      "file": "listas-2-eng/kanjilearning-2-p62-81-eng.json"
+    },
+    {
+      "id": "kanjilearning-2-p82-94-eng",
+      "name": "Kanjilearning 2 82 - 94-eng",
+      "description": "104 words from the workbook Kanjilearning 2, pages 82 to 94.",
+      "wordCount": 104,
+      "file": "listas-2-eng/kanjilearning-2-p82-94-eng.json"
+    }
+  ]
+}
